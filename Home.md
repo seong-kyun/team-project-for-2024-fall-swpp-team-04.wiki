@@ -84,20 +84,20 @@
 
 - **게임 장면 스크린샷**
 
-  ![게임 장면](https://private-user-images.githubusercontent.com/110992725/375971798-63eda979-f2a6-4bbd-a513-8bb3607dac06.PNG?)
+  ![게임 장면](https://private-user-images.githubusercontent.com/110992725/375971798-63eda979-f2a6-4bbd-a513-8bb3607dac06.PNG)
 
   게임은 일직선의 좁은 복도 형태로 구성된 스테이지에서 진행된다.  
   중력 조작 능력의 사용을 권장하기 위해 적을 처치하는 데에 활용될 수 있는 지형지물을 다양하게 배치한다.
 
 - **드론 스크린샷**
 
-  ![드론](https://private-user-images.githubusercontent.com/110992725/375971488-bf388280-48c6-4497-8876-d8b41ba2f3ce.PNG)
+  ![드론](https://private-user-images.githubusercontent.com/110992725/375971793-e66529e7-7037-404a-9798-d68a2a631141.PNG)
 
   로봇의 종류가 다양하게 있고 각각 적을 공격하는 방식이 다르다. 스테이지가 진행함에 따라 플레이어가 마주하게 되는 로봇이 달라진다.
 
 - **로봇 스크린샷**
 
-  ![로봇](https://private-user-images.githubusercontent.com/110992725/375971492-01b93ee3-bcae-41bf-901c-e500912efa7d.PNG)
+  ![로봇](https://private-user-images.githubusercontent.com/110992725/375971795-8d1457eb-4bbf-406e-a371-eb960027cd86.PNG)
 
   다양한 공격 방식을 사용하는 로봇들이 등장하며, 각 스테이지마다 독특한 로봇들과 전투를 벌이게 된다.
 
