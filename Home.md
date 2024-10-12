@@ -84,7 +84,7 @@
 
 - **게임 장면 스크린샷**
 
-  ![게임 장면](https://private-user-images.githubusercontent.com/110992725/375971495-7f44810d-a9d6-4919-a63d-744d047c49ca.PNG)
+  ![게임 장면](https://private-user-images.githubusercontent.com/110992725/375971798-63eda979-f2a6-4bbd-a513-8bb3607dac06.PNG)
 
   게임은 일직선의 좁은 복도 형태로 구성된 스테이지에서 진행된다.  
   중력 조작 능력의 사용을 권장하기 위해 적을 처치하는 데에 활용될 수 있는 지형지물을 다양하게 배치한다.
